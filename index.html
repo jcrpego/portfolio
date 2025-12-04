@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- fim google fonts -->
+    <!-- inicio bootstrap icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- fim bootstrap icons -->
+
+    <link rel="stylesheet" href="style.css">
+    <title>Developer Solution</title>
+</head> <!-- Meta dados -->
+<body>
+    <!-- Tag para limitar as laterais não ficar coladas -->
+    <header> 
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="Images/LogoDev.png" alt="Logo Portfolio">
+                </a>
+            </div> <!--fecha class Logo  -->
+            
+            <nav class="menu-desktop"> <!-- atribui a class para um Portfolio responsivo usando o menu mobaio -->
+                <ul>
+                     <!-- Chamar os itens da lista Atraves da li  -->
+                     <li><a href="#link-topo">Início</a></li>  <!-- tag a onde ficara os links do menu  -->
+                     <li><a href="#especialidades">Especialidades</a></li>
+                     <li><a href="#sobre">Sobre</a></li>
+                     <li><a href="#projetos">Projetos</a></li>
+                </ul> <!--fecha lista não ordenada-->
+            </nav> <!--fecha navegação -->
+              
+            <div class="btn-contato">
+                    <a href="#contato">
+                        <button>Contato</button>
+                    </a>
+            </div> <!--fecha div botao contato  -->
+
+        </div> <!--fecha class interface  -->
+    
+    </header>
+
+<!-- Tag main guarda o conteudo principal do site podendo ter apenas uma por pagina-->
+<main>
+    <section class="topo-do-site">
+        <div class="interface"> <!-- Para delimitar as laterais do site chama .interface   -->
+            <div class="flex">
+                <div class="txt-topo-site">
+                    <h1>TRANSFORMANDO IDEIAS EM REALIDADE DIGITAL<span>.</span></h1>
+                    <p>Criatividade e inovação andam lado a lado. Com uma combinação única de design impactante,
+                       funcionalidade intuitiva e otimização para resultados. Acredito no poder da colaboração
+                       e na sinergia criativa que surge quando mentes brilhantes se unem.</p>
+                       
+                       <div class="btn-contato"> <!--a mesma classe q esta no menu atribuindo para o botao contato usando o mesmo
+                        Estilo para aplicar para ambos não ficar recriando e deixando o css maior e o site mais lento-->
+                            <a href="#contato"> 
+                                <button>Entre em contato</button>
+                            </a> 
+                       </div> <!-- fecha buton -->
+                       
+                </div> <!--fecha txt topo site (essa é do lado esquerdo do site onde esta o texto)  -->
+                
+                <div class="img-topo-site"> <!--abre img topo site  -->
+                    <img src="Images/GuitarAzul.jpg" alt="">
+                </div> <!--fecha img topo site  -->
+            
+            </div> <!--fecha a div flex  -->
+        </div> <!-- fecha a interface -->
+    </section> <!-- final do topo do site -->
+    
+    <section id="especialidades" class="especialidades"> <!-- Inicio classe Especialidades -->
+        <!-- Por padrao para delimitar as laterais cria a classe interface 
+            para não ficar muito colada nas laterais-->
+        <div class="interface">
+                <h2 class="titulo">MINHAS <span>ESPECIALIDADES.</span> </h2>
+
+            <!-- e dentro da class interface terá a classe flex -->
+            <div class="flex">
+
+                <div class="especialidades-box">
+                    <!-- Icone code bootstrap -->
+                    <i class="bi bi-code-square"></i>
+                    <h3>Desenvolvedor</h3>
+                    <p>Estou iniciando em desenvolvimento de
+                       Sistemas para Internet, abrangendo desde
+                       a criação de sólidos back-ends até 
+                       interfaces de usuário envolventes. Minha
+                       abordagem holística garante que cada
+                       componente de um projeto funcione
+                       harmoniosamente, proporcionando uma
+                       experiência integrada aos usuários.
+                        </p>
+                </div> <!-- fim especialidades-box -->
+                
+                <div class="especialidades-box">
+                    <!-- Icone code bootstrap -->
+                    <i class="bi bi-globe"></i>
+                    <h3>Design Intuitivo </h3>
+                    <p>Minha paixão pelo design reflete-se 
+                       na criação de interfaces que vão além 
+                       do visual atraente. Foco na usabilidade, 
+                       fluidez e na criação de experiências que 
+                       não apenas impressionam esteticamente, mas
+                       também elevam a satisfação do usuário.</p>
+                </div> <!-- fim especialidades-box -->
+                
+                <div class="especialidades-box">
+                    <!-- Icone code bootstrap -->
+                    <i class="bi bi-android2"></i>
+                    <h3>Tecnologia</h3>
+                    <p>Mantenho-me atualizado com as últimas
+                       tendências em tecnologia, incorporando
+                       inovações como machine learning e inteligência
+                       artificial. A exploração contínua dessas
+                       tecnologias permite que meus projetos
+                       ultrapassem os limites convencionais.</p>
+                </div> <!-- fim especialidades-box -->
+            
+            </div> <!-- fim da classe flex -->
+        </div> <!-- fim classe interface -->
+        
+    </section> <!-- Fim Especialidades -->
+
+    <!-- Por padrao dentro de cada section colocamos a classe interface  -->
+    <section id="sobre" class="sobre"> <!-- inicio sobre  -->
+        <div class="interface"> <!-- inicio interface sobre -->
+            <div class="flex">
+                
+                <div class="img-sobre"> <!-- inicio img-sobre" -->
+                    <img src="Images/TheBeatles.jpg" alt="">
+                </div> <!-- fim img-sobre" -->
+                
+                <div class="txt-sobre"> <!-- inicio txt-sobre -->
+                    <h2>MUITO PRAZER, SOU <span>JOCIMAR A. PEGO</span></h2> 
+                    <P>Iniciante na área de desenvolvimento de sistemas 
+                        para internet, estou cursando o primeiro semestre
+                        na Faculdade de Tecnologia Prof. José Camargo - 
+                        Fatec Jales, entusiasta por transformar ideias em 
+                        soluções inovadoras.</P>
+                    <P>Acredito na importância da colaboração e comunicação 
+                        transparente. Trabalhar em equipe, contribuindo para 
+                        um ambiente satisfatório, positivo e produtivo.</P>
+                    <div class="btn-social"> <!-- inicia class btn social -->
+                    <!-- as tags "a" são in line level ficando uma do lado da outra sempre -->
+                        <a href="https://instagram.com/jocimar_pego" target="_blank"><button><i class="bi bi-instagram"></i></button></a> <!-- tag de link e icone das redes sociais-->
+                        <a href="#"><button><i class="bi bi-linkedin"></i></button></a>
+                        <a href="https://wa.me/5517996019885" target="_blank"><button><i class="bi bi-whatsapp"></i></button></a>
+                        <!-- <a href="#"><button><i class="bi bi-youtube"></i></button></a> -->
+                    </div> <!-- fim class btn social -->
+                </div> <!-- fim txt-sobre -->
+            </div> <!-- fim da class flex -->
+        </div> <!-- fim interface sobre -->
+    </section> <!-- fim sobre -->
+
+<!-- Onde estao os projetos (meu portfolio) identifica-se que 
+possui um conteiner padrao/principal que esta guardando outras
+3 divs (div que guardam os projetos)
+-Crio um conteiner principal imagina q tem um retangulo 
+dentro da classe interface chamo a classe flex
+-Depois de declarar a classe flex cria-se outras 3 divs que possui
+a mesma classe
+-1 div.img-port depois apenas duplicar a div, selecionando a linha
+e com o comando alt + shift e/+ seta para baixo faz-se as copias
+  -->
+
+<!-- ***************************-----------------***********
+style="background-image: url(Images/imagem.jpg);"
+
+-Como colocar imagem nas 3 divs
+-Será utilizado o CSS inline que é mais especifico, ir ao html
+ **Dentro da div img-port chama um atributo style consegue atribuir
+ CSS diretamente na linha da tag do HTML, nesse caso atribui-se
+ uma imagem, senão tera q mexer um por um lá no css.
+ -Uso uma imagem com dimensoes (largura) 1920 x 6137 (altura)
+ -Dentro da pagina (index) aquivo HTML e dentro da tag style 
+ chamo a propriedade background-image: ; igual q trabalha dentro
+ do css
+ -O valor desse back.. será uma url indicando onde esta a imagem
+ vindo com parenteses apertando a tecla CTRL + barra de espaço 
+ abrirá aopção da pasta de imagem escolhendo qual imagem usar
+ definindo sua primeira div, restando as outras duas divs
+ ********************************************************** -->
+
+ <!-- Para aplicar overlay (efeito de escurecer a Imagem) criando
+tbm o nome do prejeto na imagem é preciso ir ao arquivo HTML
+-Dentro das 3 divs img-port é criado outra div.
+-O conteudo sera outra div da classe overlay 
+-Dentro da div overlay coloca-se apenas o nome do projeto
+-Depois será preciso estilizar as divs overlay
+  -->
+
+    <section id="projetos" class="portfolio"> <!-- inicio portfolio -->
+        <!-- Classe interface serve para limitar as laterais do site  
+        que é padrao do projeto-->
+        <div class="interface"> <!-- inicio interface -->
+            <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
+            <div class="flex"> <!-- inicio classe flex -->
+                
+                <div class="img-port" style="background-image: url(Images/TeamFlaPlaca.png);">
+                    <div class="overlay">Projeto1</div> <!-- div overlay apenas o nome do projeto1-->
+                </div> <!-- fecha a div 1-->
+
+                <div class="img-port" style="background-image: url(Images/AldoPlaca.png);">
+                    <div class="overlay">projeto2</div> <!-- div overlay apenas o nome do projeto2-->
+                </div> <!-- fecha a div 2-->
+
+                <div class="img-port" style="background-image: url(Images/AteliePlaca.png);">
+                    <div class="overlay">Projeto3</div> <!-- div overlay apenas o nome do projeto3-->
+                </div> <!-- fecha a div 3-->
+
+            </div> <!-- fim classe flex -->
+        </div> <!-- fim interface -->
+    </section><!-- fim portifolio  -->
+
+<!-- Criando Secao de Formulario -->
+    <Section id="contato" class="formulario"> <!-- inicio formulario -->
+        <div class="interface"> <!-- inicio interface -->
+            <h2 class="titulo">FALA <span>COMIGO.</span> </h2>
+            
+            <!-- criando formulario é preciso chamar a tag de formulario-->
+            <form action=""> <!-- inicio formulario -->
+                <!-- dentro do conteudo do form irá os inputs
+                caixa de texto sendo 3 no total
+                adiciona o input type "text" e coloco um novo atributo dentro 
+                do input de propriedade placeholder="seu nome completo:" servindo
+                para colocar o texto invisivel q fica no fundo da input sendo
+                q quando digitar alguma palavra o texto desabilita o fundo.
+                -Caso queira q o usuario seja forçado a digitar tal informação
+                 chamar o atributo "required" tornando o input obrigatorio, pois,
+                 o usuario nao consegue enviar nenhum e-mail, nenhuma informação
+                 do formulario se o campo nao for preenchido -->
+                    <input type="text" name="" id="" placeholder="seu nome completo:" required>
+                    <input type="text" name="" id="" placeholder="seu e-mail:" required>
+                    <input type="text" name="" id="" placeholder="seu celular (opcional):">
+                <!-- a outra caixa de texto q tem será a caixa de mensagem onde usuario
+                digita a mensagem q ele queira enviar. Para trabalhar com msg
+                chama a tag textarea -->
+                  <textarea name="" id="" placeholder="Sua Mensagem" required></textarea>  
+
+            <!-- Agora é preciso criar o botao de "enviar" um detalhe importante
+            -esse botao não é um botao qualquer ele é um input tbm é um input tipo 
+            "submit". 
+            -se colocar um botao comum o form não enviara nada.
+            -Tem q ser um botao tipo "submit" q serve para enviar os dados digitados/inseridos
+            dentro do formulario.
+            É preciso vir na tag formulario e criar uma div q terá a seguinte
+            classe <div class="div btn-enviar"></div>
+            -dentro dessa div coloco <input type="submit" value="">
+            -o value serve para colocar um texto "ENVIAR"
+            -Dessa forma tenho a estrutura do HTML montada
+            -Agora é Trabalhar no CSS para estilizar 
+            -->
+                    <div class="btn-enviar"> <!-- inicio botao -->
+                        <input type="submit" value="ENVIAR">  
+                    </div> <!-- final botao -->
+
+            </form> <!-- fim formulario -->
+        </div> <!-- fim interface -->
+    </Section> <!-- fim formulario  -->
+    
+</main>
+
+
+<!-- Tratando rodapé saindo do main
+-Para adicionar o Rodapé trabalha com a tag <footer> não precisa de classe
+pq vai ter um unico rodape
+-Coloca a classe interface (padrao) q serve para delimitar as laterias
+- O rodape é dividido em 2 linhas que é dividido em 2 blocos, o lado 
+esquerdo fica o logo e lado direito fica os botoes das redes sociais.
+-Na linha de baixo tem um unico bloco onde fica o e-mail, podendo acrescentar
+qualquer outro informação.
+-Dentro do codigo "FOOTER" chama a div que tem a linha de cima classe interface.
+-Sendo duas linhas da mesma (div) é só copiar ou duplicar com as teclas 
+(alt + shift + barra de espaço).
+-A Linha inicial é dividida em 2 blocos (colunas) uma para o logo e outra
+para as redes sociais.
+-Chama entao uma div para atribuir uma classe de nome logo-footer
+-Dentro do primeiro bloco tenho:
+ ****** a (linha 1) <div class="line-footer"> (inicio line-footer1 logo) depois divido essa linha:
+     ****em (2) duas (colunas) sendo a coluna 1- <div class="logo-footer">
+        ****dentro dela chamo a tag <img src="Images/GuitarAzul.jpg" alt="">
+             (para facilitar o acesso da pasta de imagens combino a 
+            (tecla CTRL + barra de espaço) pronto o bloco do lado direito (coluna 1) da linha 1 esta criado
+-Para criar no bloco da linha a segunda (2) coluna apenas é preciso ir até a Linha 125
+onde esta o bloco da section/secao (SOBRE) e copiar o bloco de comando <div class="btn-social"> 
+-Depois é preciso estililizar no CSS.
+-Para fazer a linha 2 (onde esta o endereço de e-mail) é preciso adicionar um "p" Paragrafo
+e buscar o icone de e-mail no site boostrap icons (<i class="bi bi-envelope"></i>) e colar dentro
+do <p> depois o melhor é criar um link para o endereço de e-mail.
+-Criando o link para email dentro do paragrafo chamo a tag "a" que é a de link
+ dentro da tag <a href=""> coloco a propriedade "mailto:" e acrescenta o e-mail depois no valor
+ do link o conteudo do link será o mesmo e-mail transformando em um link
+-->
+<footer> <!-- inicio footer -->
+    <div class="intareface"> <!-- inicio interface -->
+        
+        <div class="line-footer"> <!-- inicio line-footer1 LINHA 1 coluna 1 logo -->
+            <!-- <div>  nao tem -->
+            <div class="flex"> <!-- inicio da div FLEX -->
+                        
+                <div class="logo-footer"> <!-- inicio logo-footer linha 1 coluna 1 -->
+                    <img src="Images/LogoDevFooter.png" alt="">
+                </div> <!-- fim logo-footer linha 1 coluna 1 -->
+
+                <div class="btn-social"> <!-- inicia botao btn social linha 1 coluna 2-->
+                    <!-- as tags "a" são in line level ficando uma do lado da outra sempre -->
+                        <a href="https://instagram.com/jocimar_pego" target="_blank"><button><i class="bi bi-instagram"></i></button></a> <!-- tag de link e icone das redes sociais-->
+                        <a href="#"><button><i class="bi bi-linkedin"></i></button></a>
+                        <a href="https://wa.me/5517996019885" target="_blank"><button><i class="bi bi-whatsapp"></i></button></a>
+                        <!-- <a href="#"><button><i class="bi bi-youtube"></i></button></a> -->
+
+                </div> <!-- fim class btn social linha 1 coluna 2-->
+            </div> <!-- fechamento da div FLEX -->
+        
+        </div> <!-- fim line-footer1 (linha 1 e colunas 1-logo e 2-botao)-->
+        
+        <div class="line-footer borda"> <!-- inicio line-footer2 -->
+            <div class="flex"> <!-- inicio da div FLEX -->
+            
+                <p><i class="bi bi-envelope-fill"></i><a href="mailto:jcr.pego@gmail.com"> jcr.pego@gmail.com</a></p>
+        
+                <div class="copyright">
+                    <p>&copy; 2023-2026 Developer Solution. Todos os direitos reservados</p>
+                </div> <!-- fim copy -->
+
+                <div> </div>
+                <div> </div>
+
+            </div> <!-- fim div FLEX -->
+
+        </div> <!-- fim line-footer2 -->
+
+    </div> <!-- fim interface -->
+</footer> <!-- fim footer -->
+
+<!-- LINK DO TOPO -->
+<a id="link-topo" href="index.html">Inicio</a>
+
+</body>
+
+</html>

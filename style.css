@@ -1,0 +1,766 @@
+/* chama o seletor do asterisco para aplicar todo elemento do documento Resetando para cor preta */
+
+/*ESTILO BLOCO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+/* Tratamento do botao contato */
+.btn-contato button {
+    margin-right: 90px;
+    padding: 10px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #0098da;
+    /* cor do botao */
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+/* Para estilizar o botao entre em contato preciso transformar em uma classe geral 
+tirando o header do buton ele fica com mesmo estilo do outro botao 
+esta tirando do bloco cabeçalho e colar no bloco das estilizações 
+gerais*/
+
+h2.titulo {
+    color: #fff;
+    font-size: 25px;
+    text-align: center;
+}
+
+h2.titulo span {
+    color: #0098da   
+    /* #00ff08; */
+}
+
+/* Para aplicar o efeito de sombreado ficando verde em volta dos icones e botoes
+e pra dar o zoom aumentando a escala trabalha-se com o elemento
+button hover tirando ele (elemento) do Estilo do bloco do 
+Hieder onde foi aplicado no Menu do botao de contato e colocar
+no dentro do bloco estilo geral, porém é preciso tirar a classe
+.btn-contato ficando apenas button:hover
+para ficar mais suave é preciso aplicar uma transicao
+transition: .2s;
+
+-Na linha 573 onde aplica o estilo no input do botao enviar (form .btn-enviar input)
+é preciso estilizar a sombra quando passar o mouse aparece uma sombra igualando
+aos outros do site.
+-Por isso é precio vir na linha 66 do bloco Estilo Global e aplicar o estilo hover
+no botao enviar da linha 573 */
+button:hover,
+form .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #0098da
+    /* #00ff08; */
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+
+/*ESTILO DO HEADER (CABEÇALHO*/
+.header {
+    padding: 20px 4%;
+}
+
+.logo{
+    padding: 20px 8%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #5c5c5c;
+    text-decoration: none;
+    /* retirar o sublinhado do menu */
+    display: inline-block;
+    transition: .2s;
+    /* para q não abra de uma vez no seco aplicando a propriedade transition cresce suavimente */
+}
+
+/* Para deixar o menu quando posicionar o mouse no menu e ficar claro */
+header a:hover {
+    color: #fff;
+    transform: scale(1.05);
+    /* para aumentar um pouco (destaque) a letra do menu quando passar o mouse  */
+}
+
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px;
+    /* espaçamento entre o menu */
+}
+
+
+/* ESTILO DO TOPO DO SITE */
+section.topo-do-site {
+    padding: 20px 4%;
+}
+
+/* Para que o texto e a imagem fiquem centralizada na horizontal é preciso usar section 
+no topo do site e chamar a classe .flex para aplicar estilização exclusiva nela q esta dentro
+da section no topo do site*/
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    /* gap espaçamento q existe entre os elementos */
+}
+
+.topo-do-site h1 {
+    /* Estilo da H1 */
+    color: #fff;
+    font-size: 38px;
+    line-height: 40px;
+    /* Altura entre linhas para ficar com visual menor */
+}
+
+.topo-do-site .txt-topo-site h1 span {
+    /* Estilo da H1 usa a tag span para alterar */
+    color: #0098da;
+    /* #00ff08 */
+}
+
+/* Chamo novamente o top do site para tratar/trabalhar mais especifico os elementos
+    q tem dentro de cada classe */
+.topo-do-site .txt-topo-site p {
+    color: #fff;
+    margin: 20px 0;
+}
+
+/* Chamando novamente a classe section topo do site e chamar a classe img top site
+dentro dessa classe possui a tag de imagem img entao possui um position 
+relative pq (top left boron ligth) só funciona se tiver um posicionamento diferente 
+do estatic que é o padrao*/
+.topo-do-site .img-topo-site img {
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+/* configurar a animação da imagem chamando a propriedade animation 
+conf o tempo q animação seja concluida 2s e a velocidade (ease-in-out) começa suave 
+fica rapida no meio e termina suave depois fique infinita e fique 
+alternando (se não colocar a propriedade alternate vai ficar caminhando do 0 ao 100
+pulando do 100 para o 0) */
+
+/* Animação do css na foto */
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 32px;
+    }
+}
+
+/* ESTILO DAS ESPECIALIDADES */
+section.especialidades {
+    padding: 20px 4%;
+}
+
+section.especialidades .flex {
+    gap: 60px;
+    /* gap seria um respiro ou um espaço entre as boxs */
+}
+
+.especialidades .especialidades-box {
+    /* chamou a section especialidade e chamou a classe especialidades-box  */
+    /* trabalhando com as caixas da especialidade */
+    color: #fff;
+    padding: 40px;
+    /* arredondando as margens das boxs */
+    border-radius: 20px;
+    /* Criando uma borda nas caixas/boxs ficando coladas uma nas outras 
+    depois será retirada pois apenas para exemplo */
+    /* border: 2px solid #fff;  */
+    /* criando uma margem entre "minhas especial.. " e as caixa/boxs */
+    margin-top: 45px;
+    transition: .2s;
+    text-align: justify;
+}
+
+/* hover quando passar o mouse em cima das caixas/box dar efeito de aparecer as bordas */
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffffff78;
+}
+
+.especialidades .especialidades-box i {
+    /* chamar apenas os icones atraves da tag i   */
+    font-size: 50px;
+    color: #0098da
+     /* #00ff08 */
+}
+
+.especialidades .especialidades-box h3 {
+    /* chama a tag h3 atribuindo a um tamanho maior */
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+/* ESTILO DO SOBRE */
+/* a config. padding 40 px (em cima e baixo) e 4% (lado esquerdo e direito) é para*/
+/* quando a tela for menor o texto as informações nao ficaram colando nas laterais 
+para ter um respiro um espaço*/
+section.sobre {
+    padding: 20px 4%;
+    margin-right: 80px;
+}
+
+/* Para ter espaço nos textos usa-se a class flex por padrao
+ela ja vem com display flex é necessario estilizar para q 
+ganhe um respiro ou alinhamento melhor
+chamando a section q possui a classe sobre e dentro dessa classe
+ela possui a classe flex podendo estilizar da forma q quiser 
+aplicando uma aline-itens e o gap (respiro) de 60px alinhando 
+horizontalmente 
+-Criando a classe flex consegue aplicar algum estilo mais especifico
+a depender de cada necessidade de cada sessao ficando alinhadas
+depois trabalhando com responsivo ficara mais facil de manipular
+esses elementos */
+section.sobre .flex {
+    align-items: center;
+    gap: 60px;
+}
+
+
+/* Esta tratando do texto nos paragrafos */
+/* todo texto q tiver dentro do txt sobre sera de cor branca */
+.sobre .txt-sobre {
+    color: #fff
+}
+
+/* chama o txt-sobre e chama o H2 q tem dentro dele aumenta o tamanho
+da fonte 
+-Chamando line-height 40 tera um espaço menor entre linhas no 
+escrito "muito prazer sou..."
+-colocando uma distancia do titulo "muito prazer.. 
+para os paragrafos usando a margin-bottom*/
+.sobre .txt-sobre h2 {
+    font-size: 30px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+/* Agora é jogar o span para a parte de baixo (sou jocim..) 
+o span é um elemento in-line level (fica sem na mesma linha)
+é preciso converter para o block level para q ele fique sempre
+na linha de baixo chamando o h2 que dentro dele tem o span
+para jogar linha de baixo basta mencionar q o span tem o display 
+block*/
+.sobre .txt-sobre h2 span {
+    color: #0098da;
+    /* #00ff08; */
+    display: block;
+}
+
+/* Agora alterar os paragrafos */
+.sobre .txt-sobre p {
+    margin: 20px 0;
+    text-align: justify;
+}
+
+/* Estilizar os botos redes sociais pois são mais especificos
+fazendo da seguinte forma chamando a classe .sobre .txt-sobre 
+e chamando tbm a div q tem dentro dela a classe .btn-social e
+dentro da (classe .btn-social temos o button.
+-A partir do button q faz a estilização
+*/
+
+/* .sobre .txt-sobre .btn-social button{ */
+/* A linha de comando do bloco "SOBRE" foi descontinuada para que os botoes
+das redes sociais do rodape ficassem iguais aos outros do site  */
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    /* criando um quadrado nos icones 
+    a partir de agora ficara redondo
+    chamando o border radiuns 50%
+    Ou entao 30px sendo metade do width e height para ficar
+    um circulo tamanho perfeito
+    -Aumentar o tamanho dos icones atraves fonte-size  
+    -Quando mouse posicionar em cima do icone ficar mostrando
+    não a seta mas sim a maozinha colocar a propriedade
+    cursor: pointer;
+    margin para dar espaço entre os icones
+    */
+    border-radius: 50%;
+    border: none;
+    background-color: #0098da;
+    /* #00ff08; */
+    font-size: 22px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* ESTILO DO PORTIFOLIO */
+/* box shadow serve para criar uma borda com sombra no inicio
+do "Meu Portifolio" depois so "sobre" (muito prazer..)
+*/
+section.portfolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1D;
+}
+
+/* dentro da classe portfolio tem a classe flex, onde faz o tratamento
+diretamente dentro dessa classe/secao portfolio, não podendo trabalhar
+geral senao afeta a todo o site.
+-Nesse caso trabalha apenas a secao Portfolio
+-Chamando a classe flex
+-Chamando a propriedade gap 80px para criar uma distancia/respiro entre
+as caixas/boxs mas caso não queira usar o gap.
+-Usa-se a propriedade justify-content: space-around; trazendo uma
+configuração mais organizada, separando as caixas/box/quadro do meu
+portfolio sem precisar fazer ajustes.*/
+
+/* Para dar espaço entre linha "Meu Portfolio" e o conteiner 
+as 3 divs que contem as caixas/boxs/retangulo é preciso chamar
+a propriedade dentro do section.portfolio .flex onde estilizou
+a classe flex, inclusive é o conteiner padrao onde esta guardando
+todos os projetos.
+-Atribuindo a propriedade 
+ */
+section.portfolio .flex {
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+/* Nesse momento é estilizado as 3 divs img-port 
+chamando a classe img-port atribuindo algumas propriedades
+quando acrescento a propriedade background-color: #00ff08; acabo
+criando um chroma key (apenas demonstrar como ficou para se localizar)
+depois sera excluido essa propriedade, para q seja colocada uma imagem
+
+***************************-----------------***********
+-esse bloco é trabalhado no arquivo HTML pagina index
+style="background-image: url(Images/imagem.jpg);"
+
+-Como colocar imagem nas 3 divs
+-Será utilizado o CSS inline que é mais especifico, ir ao html
+ **Dentro da div img-port chama um atributo style consegue atribuir
+ CSS diretamente na linha da tag do HTML, nesse caso atribui-se
+ uma imagem, senão tera q mexer um por um lá no css.
+ -Uso uma imagem com dimensoes (largura) 1920 x 6137 (altura)
+ -Dentro da pagina (index) aquivo HTML e dentro da tag style 
+ chamo a propriedade background-image: ; igual q trabalha dentro
+ do css
+ -O valor desse back.. será uma url indicando onde esta a imagem
+ vindo com parenteses apertando a tecla CTRL + barra de espaço 
+ abrirá aopção da pasta de imagem escolhendo qual imagem usar
+ definindo sua primeira div, restando as outras duas divs
+ 
+ ****************
+
+-Depois sera criado um espaço entre as divs
+-Atribui algumas propriedades width (largura) height (altura)
+*/
+
+/* No HTML esta trabalhando com background image aqui no CSS
+trabalha com as propriedades do background a primeira será
+o background size (tamanho do back) dentro da classe .img-port
+-Atribuindo a propriedade cover dessa forma a imagem ja se adapta
+porem a parte de baixo ficou cortada.
+-Abaixo do background-size: cover; vou atribuir outro back..
+-chama o background-position: ; definindo a posição primeiro na
+horizontal no eixo "X" usando o 100% nao muda nada, porem na posição
+vertical no eixo "Y" escolho 0% (zero por cento) começando no topo
+da imagem (não mudando nada). */
+
+.img-port {
+    width: 360px;
+    height: 460px;
+    /* background-color: #00ff08;  */
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 8s;
+    cursor: pointer;
+    border-radius: 40px;
+    /* nesse momento estilizar as 3 divs do html 
+esse bloco img-port a classe onde personalizou exclusivamente 
+as 3 divs do portfolio adicionando a propriedade
+-Importante ter a propriedade position: relative; senao o efeito
+overlay nao funciona
+*/
+    position: relative;
+}
+
+/* -Para aplicar o efeito de rolagem 
+chamo novamente a classe .img-port e chama a pseudoclasse
+""hover""
+-Depois copiar a linha acima ""background-position: 100% 0%;""
+altero a posição vertical no eixo "Y" valor onde é 
+0% (zero por cento) passo a colocar o valor de 100% dessa forma
+quando acessar a pagina e colocar o mouse sobre a imagem 
+dara um efeito na imagem indo para o final dela.
+-Agora para que fique mais suave e dar um efeito de rolagem
+é preciso aplicar uma transição indo ma classe img-port no bloco
+acima.
+-Aplicar: transition: 8s;
+-depois para dar efeito no mouse (da maozinha) atribui a propriedade 
+cursor pointer
+-Para arredondar a borda atribui outra propriedade
+border radius*/
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+/* Para aplicar overlay (efeito de escurecer a Imagem) criando
+tbm o nome do prejeto na imagem
+ir ao arquivo HTML */
+
+/* -depois de atribuir a img-post a propriedade position: relative;
+-Aqui abaixo chama a classe overlay 
+-dentro da classe overlay aplica uma resposta para o position: relative;
+chamando a propriedade position: absolute;
+-A partir de agora a classe overlay somente irá trabalhar dentro
+da classe img-port justamente por causa do position: relative;
+-Trabalhando com 
+top 0 -A distancia da parte de cima é zero
+left 0 -O deslocamento do lado esquerdo sera zero tbm
+width: 100%; tomando toda largura da tela
+height: 100%; 
+*/
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* para ver se esta funcionando chama a propriedade: */
+    background-color: #000000b8;
+    /* Feito o tratamento nas divs caixas/box ficarm com as bordas
+    quadradas. Para arredondar as bordas chama a propriedade abaixo */
+    border-radius: 40px;
+    /* Para posicionar o texto no meio da div caixa chamando
+    dentro da classe overlay a propriedade abaixo: */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Para personalizar o texto aplica propriedades abaixo
+    deixando a font mais pesada com 600 */
+    font-size: 24px;
+    font-weight: 600;
+    /* Altera a cor da font para branco */
+    color: #fff;
+    /*Não quero q o overlay fique em evidencia quando o usuario
+    entrar no site, aparecer somente quando passar o mouse,
+    trabalhando com opacidade do overlay.
+    - Aplicar a propriedade opacity: 0; (opacidade inicial zero)
+    mas dessa forma a opacidade deixa de existir ficando normal/
+    tranparente 
+    */
+    opacity: 0;
+    /* Para suavisar é preciso chamar a propriedade transition: .5s; 
+    para acontecer o efeito suave*/
+    transition: .7s;
+}
+
+/* chama novamente a classe .overlay 
+trabalhando com o pseudoclasse hover quando o usuario passar o
+mouse por cima deixará de ser transparente a opacidade e mudará 
+para a propriedade "opacity: 1" ficando totalmente o overlay visivel;
+-Ficou um pouco seco 
+*/
+.overlay:hover {
+    opacity: 1;
+}
+
+/* BLOCO DO FORMULARIO DE CONTATO */
+/* Estilizar a classe da section/secao que é o forumlario 
+
+*/
+section.formulario {
+    padding: 80px 4%;
+}
+
+/* aqui chamo a tag form, aplicando uma largura maxima não querendo
+q o forumlario ultrapasse os limites q estaleci aqui terá uma largura
+maxima de 500px chamando a propriedade max-width: 500px; ou seja o
+o formulario independente do tamanho da tela não ultrapassa os 500px
+de Largura.
+-Para centralizar o formulario chama a propriedade margin: 0 auto;
+-Para colocar um campo de texto um embaixo do outro tem-se 2 opçoes:
+ 1-Pode chamar todos os inputs dentro do CSS e dizer q ele terá uma
+ display block com isso todos os campos ficarão um embaixo do outro.
+ 2-Ou aplicar o display flex no formulario indo abaixo do margin, com 
+ essa função os elementos ja ficaram um do lado do outro.
+ -Para centralizar um configuração melhor é preciso chamar a propriedade
+ justify-content: center; com isso fica mais centralizado.
+ -Quando declaro a propriedade "flex-direction: column;" os elementos
+ não ficaram um do lado do outro ficando em coluna.
+ -Nesse caso ficou muito colado um no outro entao:
+ -Aplico um respiro/espaço entre os inputs, através da propriedade 
+ "gap" com valor tipo 10px com isso ja crio um distanciamento.
+ -Percebe q os elementos começam a ganhar forma
+ -Agora é estilizar campo por campo para ficar mais agradavel
+*/
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+/* Chamo novamente a tag de formulario e declaro o input ou seja
+estou chamando todos os campos de texto q tem dentro do formulario
+e para os inputs aplica as seguintes propriedades
+-width: 100%; largura - toma todo espaço da tag do formulario
+-background-color: #00000032; ficando uma transparencia
+-tirando a borda chamando a propriedade border
+-depois caso clicar em cima ainda consta um contorno que tem nome
+"outline" chamando a propriedade para retirar
+-Aumentar o acolchoamento (espaço interno q tem dentro dos elementos)
+chamando a propriedade padding: 
+sendo em cima e em baixo terão 20px 
+e nas laterais lado esquerdo e direito terão 15px;
+-O fundo -background-color: #00000032 não esta evidente esta invisivel 
+é preciso deixar mais claro foi preciso alterar para background-color: #242424;  
+-Arredondar as bordas chamando a propriedade border-radius: 40px;
+-Na caixa mensagem o fundo esta com a cor branca é preciso alterar e 
+deixar igual ao fundo dos outros campos do formulario, basta acrescentar
+onde foi declarado os estilos dos inputs uma propriedade no inicio do form input{
+colocando uma virgula e chamando a propriedade "form textarea", simples.
+-Ficando assim com o mesmo estilo em todo formulario
+*/
+form input,
+form textarea {
+    width: 100%;
+    background-color: #242424;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+/* Caso queira alterar a cor da letra dos botoes do formulario
+onde esta em branco é preciso chamar o form novamente e alterar 
+a propriedade atribuindo ao "placeholder" a cor desejada.
+-Ficando a criterio caso queira estilizar
+-Mas ficará na cor branca mesmo (apenas exemplo) sendo q ficou
+como comentario o comando abaixo */
+/* form input::placeholder{
+    color: #00ff08;
+} */
+
+/* -Mas é preciso aplicar um estilo exclusivo para a text area, pq se clicar
+no canto inferior direito consegue mexer no tamanho da caixa e vai quabrando
+o site é preciso limitar a text area.
+-Portanto chamo a classe novamente e atribui os seguintes estilos.
+-Para que não fique redimensionado chama a propriedade resize: none; dessa forma
+não consegue mudar o tamanho.
+-Para alterar a altura maxima da text area é preciso chamar a propriedade
+max-height: no valor de 200px; indepedente da quantidade de caracter que
+o usuario digitar.
+*/
+form textarea {
+    resize: none;
+    max-height: 300px;
+}
+
+/* Para estilizar o botao q esta dentro da classe div bt-enviar no html
+chamar novamente a tag form espaço e chamo a classe "btn-enviar"
+-O botao esta muito junto a caixa text area para isso chama a propriedade
+margin top 20px como padrao, ficando o botao enviar com respiro/espaço/distancia */
+
+form .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* É preciso atentar para o input q esta sendo declarado abaixo, pois, é necessario
+declarar o tipo de input q quer trabalhar faz o seguinte:
+-Chama form .btn-enviar input abre e fecha colchetes e declara 
+[type=submit] agora consegue trabalhar apenas com um tipo especifico de
+input. 
+-Se não determinar esse comando [type=submit] ele irá aplicar esse estilo
+para todos os inputs q tenha dentro das classes.
+-Sera atribuido para a largura width: 120px;
+*/
+
+/*-É precio ir até linha 66 do bloco "Estilo Global" e aplicar o estilo hover
+no "form .btn-enviar input" botao enviar. */
+
+form .btn-enviar input {
+    width: 120px;
+    background-color: #0098da;
+    /* #00ff08; */
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+/* ESTILO DO RODAPE */
+/* box shadow serve para criar uma borda com sombra no inicio
+do "RODAPE" depois do "FORMULARIO"
+*/
+footer {
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1D;
+}
+
+/* ESTILO DO BOTAO VOLTA INICIO PAGINA */
+#link-topo {
+    text-decoration: none;
+    color: #2e2d2d;
+    background-color: #131212;
+    padding: 10px;
+    position: fixed;
+    right: 10px;
+    bottom: 5px;
+    font-size: 13px;
+    /* box-shadow: 3px 3px 10px #242424; */
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .6s;
+}
+
+/* É preciso chamar a tag footer e dentro tem a classe .flex para trabalhar
+importante 'se chamar somente a classe .flex todas as classes q tiver o flex
+dentro do html terá alteracao'.
+-Por isso q é preciso ter a tag footer
+-Um detalhe importante a propriedade <justify-content: space-between;> só 
+funciona com os elementos q possuem o display flex (declarado)
+*/
+footer .flex {
+    justify-content: space-between;
+}
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+footer .line-footer .copyright{
+    padding: 10px;
+    color: #fff;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    
+}
+
+footer .line-footer .menu-desktop a{
+    color: #5c5c5c;
+    text-decoration: none;
+    /* retirar o sublinhado do menu */
+    display: inline-block;
+    transition: .2s;
+    /* para q não abra de uma vez no seco aplicando a propriedade transition cresce suavimente */
+
+}
+
+
+/* Trabalhando a borda na cor verde da segunda linha do rodape/footer 
+-Vai ao HTML linha 297 procura pelo comando
+    <div class="line-footer borda"> <!-- inicio line-footer2 -->
+-Pode adicionar depois de "line-footer" mais uma classe de nome "borda"
+depois chama .borda no CSS e estiliza com esse comando
+border-top: 2px solid #00ff08; */
+.borda {
+    border-top: 2px solid #0098da;
+    /* #00ff08; */
+}
+
+/* .sobre .txt-sobre .btn-social button{ */
+/* A linha de comando 272 do bloco "SOBRE" foi descontinuada para que os botoes
+das redes sociais do rodape ficassem iguais aos outros do site  */
+
+/* Para tratar o email temos no HTML a classe line-footer e dentro tem o <p> paragrafo
+-Chama a classe line-footer chamo o <p> Paragrafo e tbm a tag <i> icone
+-O estilo sera aplicada apenas para o icone
+-Chama a propriedade color e indico a cor esse comando é para alterar a cor
+do icone de email
+-font size aumenta o tamanho do icone
+*/
+footer .line-footer p i {
+    color: #0098da;
+    /* #00ff08; */
+    font-size: 22px;
+}
+
+/* Estilizar o link do e-mail */
+footer .line-footer p a {
+    color: #fff;
+}
+
+/* SITE RESPONSIVO 
+uma regra da @media screen oq vc não modifica apague
+para nao deixar o CSS muito longo e pesado
+*/
+@media screen and (max-width: 1300px) {
+
+    /* CLASSES GERAIS */
+    .flex {
+        flex-direction: column;
+    }
+
+    h2.titulo {
+        font-size: 34px;
+        line-height: 30PX;
+    }
+
+    /* CABEÇALHO */
+    .menu-desktop,
+    .btn-contato {
+        display: none;
+    }
+}
+
+/* TOPO DO SITE */
+section.topo-do-site .flex {
+    gap: 20px;
+}
+
+section.topo-do-site {
+    padding: 20px 8%;
+}
+
+.topo-do-site h1 {
+    font-size: 30px;
+
+    .topo-do-site .img-topo-site img {
+        width: 100%;
+    }
+}
+
+/* ESTILO DAS ESPECIALIDADES */
+section.especialidades {
+    padding: 40px 8%;
+}
+
+/* Video pausado 18:18 */
